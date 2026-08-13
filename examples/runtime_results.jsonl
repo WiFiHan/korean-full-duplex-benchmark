@@ -1,0 +1,2 @@
+{"conversation_id":"conversation_1.wav","response_tokens":[],"response_text":["첫 답변입니다.","두 번째 답변입니다."],"user_timestamps":[[0,16000],[32000,48000]],"ai_timestamps":[[8000,24000],[52000,68000]]}
+{"conversation_id":"conversation_2.wav","response_tokens":[],"response_text":["예약 변경을 도와드리겠습니다.","네, 내일도 가능합니다."],"user_timestamps":[[0,16000],[32000,48000]],"ai_timestamps":[[8000,24000],[52000,68000]]}

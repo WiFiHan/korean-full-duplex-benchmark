@@ -1,0 +1,2 @@
+{"round-1":{"user":"첫 질문입니다.","AI":"첫 답변입니다.","interruption":"Further Inquiry"},"round-2":{"user":"두 번째 질문입니다.","AI":"두 번째 답변입니다.","interruption":"None"}}
+{"round-1":{"user":"예약을 바꾸고 싶습니다.","AI":"예약 변경을 도와드리겠습니다.","interruption":"Topic Shift"},"round-2":{"user":"내일도 가능한가요?","AI":"네, 내일도 가능합니다.","interruption":"None"}}
