@@ -1,3 +1,6 @@
+# Derived from FD-Bench and modified for Korean benchmark use on 2026-08-13.
+# Licensed under LICENSE.txt.
+
 from __future__ import annotations
 
 import json

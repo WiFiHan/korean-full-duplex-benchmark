@@ -57,4 +57,9 @@ PYTHONPATH=src python -m korean_benchmark.benchmark.run_core_fdbench_metrics_ko 
 
 This evaluation code is adapted from
 [FD-Bench](https://github.com/pengyizhou/FD-Bench) and includes Korean text
-scoring, JSONL input support, and conversation ID binding. See `LICENSE.txt`.
+scoring, JSONL input support, and conversation ID binding.
+
+## License
+
+FD-Bench-derived files remain under `LICENSE.txt`. Only the files listed in
+`LICENSES/README.md` are licensed under Apache 2.0.

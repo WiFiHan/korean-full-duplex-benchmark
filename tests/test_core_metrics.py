@@ -1,3 +1,5 @@
+# Tests FD-Bench-derived behavior; licensed under LICENSE.txt.
+
 from __future__ import annotations
 
 import json
